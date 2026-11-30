@@ -22,6 +22,7 @@
 <url><loc>https://ajxa.github.io/CellVoteR/reference/dot-check_missing_feats.html</loc></url>
 <url><loc>https://ajxa.github.io/CellVoteR/reference/dot-feature_space.html</loc></url>
 <url><loc>https://ajxa.github.io/CellVoteR/reference/dot-hush.html</loc></url>
+<url><loc>https://ajxa.github.io/CellVoteR/reference/dot-label_category_lookup.html</loc></url>
 <url><loc>https://ajxa.github.io/CellVoteR/reference/dot-unpack_markers.html</loc></url>
 <url><loc>https://ajxa.github.io/CellVoteR/reference/dot-valid_broad_marker_struct.html</loc></url>
 <url><loc>https://ajxa.github.io/CellVoteR/reference/estimate_cluster_params.html</loc></url>
@@ -42,6 +43,7 @@
 <url><loc>https://ajxa.github.io/CellVoteR/reference/print_inline_vec.html</loc></url>
 <url><loc>https://ajxa.github.io/CellVoteR/reference/print_status_bar.html</loc></url>
 <url><loc>https://ajxa.github.io/CellVoteR/reference/rank_cluster_markers.html</loc></url>
+<url><loc>https://ajxa.github.io/CellVoteR/reference/resolve_category_ties.html</loc></url>
 <url><loc>https://ajxa.github.io/CellVoteR/reference/resolve_consensus_labels.html</loc></url>
 <url><loc>https://ajxa.github.io/CellVoteR/reference/run_cellvoter.html</loc></url>
 <url><loc>https://ajxa.github.io/CellVoteR/reference/score_markers_against_panel.html</loc></url>

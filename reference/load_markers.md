@@ -68,6 +68,15 @@ A named list with components:
   by label, values are character vectors of markers. The
   `unnamed_broad_cat_label` group (if any) is placed last.
 
+- label_category:
+
+  Named character vector mapping each fine label to its category as
+  given in the input, before any re-assignment to
+  `unnamed_broad_cat_label` (so `"cancer"` and `"normal"` labels stay
+  distinguishable). A label that appears under more than one category
+  maps to `NA`, with a warning. Used by
+  [`resolve_category_ties()`](https://ajxa.github.io/CellVoteR/reference/resolve_category_ties.md).
+
 ## Expected file layout
 
 The input file must contain at least four columns (names configurable):

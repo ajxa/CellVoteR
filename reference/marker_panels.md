@@ -13,7 +13,7 @@ data(marker_panels)
 
 ## Format
 
-A named `list` of lists. The `GBM` sublist contains three `data.frame`
+A named `list` of lists. The `GBM` sublist contains four `data.frame`
 objects:
 
 - GBM:
@@ -47,6 +47,25 @@ objects:
   :   A data frame containing cell-type marker panels derived from the
       multi-layered transcriptional architecture of glioblastoma
       ecosystems defined by Nomura et al. (2025).
+
+  GBM_RNA_reference_panel_v1
+
+  :   A reference panel for separating malignant from normal cells in
+      GBM nuclear RNA (24 fine labels). Malignant state lists are based
+      on Nomura et al. (2025); normal, immune and vascular lists on
+      `gbmap_neftel_full`. The lists were then edited against
+      single-nucleus multiome data with per-nucleus DNA copy-number
+      calls (chr7 gain and chr10 loss) as ground truth: the NEU list is
+      removed and the Neuron list extended, genes detected at least as
+      often in the matching normal cell type as in malignant cells are
+      removed from the AC and GPC lists, and genes shared with malignant
+      GPC cells are removed from the OPC normal list. Malignant `OPC`
+      and normal `OPC normal` are separate labels. Intended to be used
+      together with
+      [`resolve_category_ties()`](https://ajxa.github.io/CellVoteR/reference/resolve_category_ties.md).
+      Derived on 10x multiome nuclei; use on imaging platforms (e.g.
+      CosMx) needs its own validation. Gene symbols are as in the source
+      panels and include some older symbols.
 
 ## Source
 

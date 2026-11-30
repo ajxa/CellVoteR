@@ -153,6 +153,8 @@ CellVoteR](https://ajxa.github.io/CellVoteR/authors.html#citation)
   : Print a status bar with icons
 - [`rank_cluster_markers()`](https://ajxa.github.io/CellVoteR/reference/rank_cluster_markers.md)
   : Rank markers for each cluster using scran::findMarkers()
+- [`resolve_category_ties()`](https://ajxa.github.io/CellVoteR/reference/resolve_category_ties.md)
+  : Resolve same-category ties left by the consensus vote
 - [`resolve_consensus_labels()`](https://ajxa.github.io/CellVoteR/reference/resolve_consensus_labels.md)
   : Resolve final cell labels via majority vote
 - [`run_cellvoter()`](https://ajxa.github.io/CellVoteR/reference/run_cellvoter.md)
